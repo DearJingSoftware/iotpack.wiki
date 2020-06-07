@@ -1,1 +1,1 @@
-Welcome to the iotpack wiki!
+### [文档](http://doc.daily.iotpack.addpoints.cn)
