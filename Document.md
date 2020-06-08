@@ -1,1 +1,1 @@
-### [文档](http://doc.daily.iotpack.addpoints.cn)
+### [Document](http://doc.daily.iotpack.addpoints.cn)
